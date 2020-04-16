@@ -109,8 +109,14 @@ Single Point of Failure :
 3) Multiple Regions
 
 SQL vs NOSQL : 
-1) Cassandra : Load Balancing, Replication , Distributed Consensus Quorum
+1) Cassandra : Load Balancing, Replication , Distributed Consensus  Quorum
 2) 
+
+Master Slave Architecture :
+Split Brain Problem : 
+Distributed consensus : 2PC, 3PC, MVCC (Postgress), SAGA, 
+
+
 
 
 
